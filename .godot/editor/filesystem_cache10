@@ -1,0 +1,34 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1757759408
+default_bus_layout.tres::AudioBusLayout/AudioBusLayout::-1::1757742478::0::1::::<><><>0<>0<><>::
+default_env.tres::Environment/Environment::-1::1757742478::0::1::::<><><>0<>0<><>::
+export_presets.cfg::TextFile::-1::1757759408::0::1::::<><><>0<>0<><>::
+icon.png::CompressedTexture2D/CompressedTexture2D::168630518859653242::1757742364::1757742517::1::::<><><>0<>0<>3e1af34f5687d3ac4930e17e54f07c2c<>res://.godot/imported/icon.png-487276ed1e3a0c39cad0279d744ee560.ctex::
+main.tscn::PackedScene::3223540297263456934::1757759306::0::1::::<><><>0<>0<><>::uid://bxcd541lurudo::::res://main.gd<>uid://ci84p263k6qd5::::res://player.tscn<>uid://dfcrryjr55r8a::::res://mob.tscn<>uid://dqarjlsh3bkxc::::res://fonts/Montserrat-Medium.ttf<>uid://dggx0wur273fa::::res://score_label.gd
+player.gd::GDScript::6738862268991851501::1757758612::0::1::::<>CharacterBody3D<><>0<>0<><>::
+player.tscn::PackedScene::5404265629379417756::1757759316::0::1::::<><><>0<>0<><>::uid://c3amcva2q6wq4::::res://player.gd<>uid://dcb7ilxk5hdin::::res://art/player.glb<>uid://d206pqj5cmsax::::res://art/Robot.glb
+mob.gd::GDScript::1359890139850963577::1757758774::0::1::::<>CharacterBody3D<><>0<>0<><>::
+mob.tscn::PackedScene::7515398847428333142::1757759306::0::1::::<><><>0<>0<><>::uid://tm0gr4i25n0t::::res://mob.gd<>uid://bdmflnyiuyr57::::res://art/mob.glb
+main.gd::GDScript::4005130131540688492::1757755610::0::1::::<>Node<><>0<>0<><>::
+music_player.tscn::PackedScene::2532236563883257225::1757759306::0::1::::<><><>0<>0<><>::uid://d0sbd6vsmtqb8::::res://art/House In a Forest Loop.ogg
+control.gd::GDScript::712145193299324296::1757758973::0::1::::<>Control<><>0<>0<><>::
+menu.tscn::PackedScene::6845434953559512810::1757759306::0::1::::<><><>0<>0<><>::uid://ke76r7eibo7i::::res://control.gd<>uid://comdmv36ujjcw::::res://art/5ac63093cee261919c7bcf5230ee397f346bbc6d_2_1035x517.jpeg<>uid://dqarjlsh3bkxc::::res://fonts/Montserrat-Medium.ttf
+score_label.gd::GDScript::7594223702332672234::1757755172::0::1::::<>Label<><>0<>0<><>::
+::res://art/::1757759175
+5ac63093cee261919c7bcf5230ee397f346bbc6d_2_1035x517.jpeg::CompressedTexture2D::5780462439552996710::1757759017::1757759017::1::::<><><>0<>0<>6cc35745ad7e1d35c2843a1351d0bdb3<>res://.godot/imported/5ac63093cee261919c7bcf5230ee397f346bbc6d_2_1035x517.jpeg-ba675811c6b373bd5dd7c179d85ee593.ctex::
+body.material::StandardMaterial3D/StandardMaterial3D::-1::1757742364::0::1::::<><><>0<>0<><>::
+eye.material::StandardMaterial3D/StandardMaterial3D::-1::1757742364::0::1::::<><><>0<>0<><>::
+House In a Forest Loop.ogg::AudioStreamOggVorbis/AudioStreamOggVorbis::8951209677477056091::1757742364::1757742517::1::::<><><>0<>0<>217a31c9fab64b5af60d91376a6b172d<>res://.godot/imported/House In a Forest Loop.ogg-1a6a72ae843ad792b7039931227e8d50.oggvorbisstr::
+mob.glb::PackedScene/PackedScene::2622083696622733664::1757742364::1757742518::1::::<><><>0<>0<>743eb8a0ae9df4c3267d4e9ed09a4bde<>res://.godot/imported/mob.glb-3afb43c03b9d1598b6af5154e2543eac.scn::
+mob_body.material::StandardMaterial3D/StandardMaterial3D::-1::1757742364::0::1::::<><><>0<>0<><>::
+mob_eye.material::StandardMaterial3D/StandardMaterial3D::-1::1757742364::0::1::::<><><>0<>0<><>::
+player.glb::PackedScene/PackedScene::7303661960011270081::1757742364::1757742518::1::::<><><>0<>0<>a1356730f16d65af32b92a64440f60a8<>res://.godot/imported/player.glb-08dcfb373480a049995065542e37637b.scn::
+pupil.material::StandardMaterial3D/StandardMaterial3D::-1::1757742364::0::1::::<><><>0<>0<><>::
+Robot.glb::PackedScene::9107880142485075679::1757759175::1757759175::1::::<><><>0<>0<>07e4db9438c86e1c2d88f77477660632<>res://.godot/imported/Robot.glb-522b7bf3dc8befe52db7764aa24cf851.scn::
+::res://docs/::1757759421
+index.apple-touch-icon.png::CompressedTexture2D::2422566458956218775::1757759421::1757759441::1::::<><><>0<>0<>a0fd886b905f4829e9c48ae0366dadf3<>res://.godot/imported/index.apple-touch-icon.png-b21a756d869f84af832970a74d8371bc.ctex::
+index.icon.png::CompressedTexture2D::5007099944085580876::1757759421::1757759441::1::::<><><>0<>0<>fe1d484dcc9e73560c84322d753b211e<>res://.godot/imported/index.icon.png-b92c9a802ad4b78e247784454a6b506f.ctex::
+index.png::CompressedTexture2D::2589568726320643933::1757759421::1757759441::1::::<><><>0<>0<>9b14c8981e3cbe21648e5a37d5a6c8f9<>res://.godot/imported/index.png-0c78d14d192abe5f22f8c25928ca1ab8.ctex::
+::res://fonts/::1757742517
+LICENSE.txt::TextFile/TextFile::-1::1757742364::0::1::::<><><>0<>0<><>::
+Montserrat-Medium.ttf::FontFile/FontFile::8283332416228843360::1757742364::1757742517::1::::<><><>0<>0<>e349a86ce9fce389c62b670b9fe4e597<>res://.godot/imported/Montserrat-Medium.ttf-e832861e4ad4110e172112dc430c04b0.fontdata::

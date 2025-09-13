@@ -1,0 +1,10 @@
+res://player.gd
+res://main.tscn
+res://player.tscn
+res://mob.gd
+res://mob.tscn
+res://main.gd
+res://score_label.gd
+res://music_player.tscn
+res://control.gd
+res://menu.tscn
